@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Tirth Jain</h1>
 <h3 align="center">A passionate backend developer from India</h3>
 
-- 🌱 I’m currently learning **Artificial Intelligence**
-
-- 📫 How to reach me **jaintirth2610@gmail.com**
+- 📫 Reach me at **jaintirth2610@gmail.com**
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1ZeC2isuGN-nFOxn1HbwHsdb6E1vNbCQz/view?usp=sharing](https://drive.google.com/file/d/1ZeC2isuGN-nFOxn1HbwHsdb6E1vNbCQz/view?usp=sharing)
 
